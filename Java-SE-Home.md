@@ -10,4 +10,5 @@ Local classes are classes that are defined in a block, which is a group of zero 
 
 Local class can be defined inside any block (see Expressions, Statements, and Blocks for more information).
 
+Static initializers or member interfaces can not be declared in a local class.  
 A local class can have static members provided that they are constant variables. 
