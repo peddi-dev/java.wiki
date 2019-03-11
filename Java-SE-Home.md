@@ -15,3 +15,5 @@ Local class can be defined inside any block (see Expressions, Statements, and Bl
 Static initializers or member interfaces can not be declared in a local class. But a local class can have static members provided that they are constant variables. 
 
 #### Anonymous Classes
+Anonymous classes are local classes without names. Use anonymous class if a local is used only once.  
+ 
