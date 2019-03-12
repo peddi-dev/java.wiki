@@ -6,6 +6,7 @@ Java Standard Edition(SE) Home
 In the Streams API, operations that return a stream are lazy, and operations that return a non-stream result (or return no result, such as forEach()) are eager. 
 
 ### Nested Classses
+Java allows to define a class within another class. 
 
 #### Java Local Classes
 Local classes are classes that are defined in a block, which is a group of zero or more statements between balanced braces. Typically local classes are defined in the body of a method.
@@ -16,4 +17,6 @@ Static initializers or member interfaces can not be declared in a local class. B
 
 #### Anonymous Classes
 Anonymous classes are local classes without names. Use anonymous class if a local is used only once.  
+
+Serialization of inner classes, including local and anonymous classes is strongly discouraged because compiler generic synthetic constructs while compiling nested classes. 
  
